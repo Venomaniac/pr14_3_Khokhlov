@@ -1,0 +1,16 @@
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\bin\Debug\net8.0-windows\pr14_3_Khokhlov.exe
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\bin\Debug\net8.0-windows\pr14_3_Khokhlov.deps.json
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\bin\Debug\net8.0-windows\pr14_3_Khokhlov.runtimeconfig.json
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\bin\Debug\net8.0-windows\pr14_3_Khokhlov.dll
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\bin\Debug\net8.0-windows\pr14_3_Khokhlov.pdb
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\pr14_3_Khokhlov.Form1.resources
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\pr14_3_Khokhlov.csproj.GenerateResource.cache
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\pr14_3_Khokhlov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\pr14_3_Khokhlov.AssemblyInfoInputs.cache
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\pr14_3_Khokhlov.AssemblyInfo.cs
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\pr14_3_Khokhlov.csproj.CoreCompileInputs.cache
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\pr14_3_Khokhlov.dll
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\refint\pr14_3_Khokhlov.dll
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\pr14_3_Khokhlov.pdb
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\pr14_3_Khokhlov.genruntimeconfig.cache
+C:\Users\rodio\OneDrive\Desktop\Алгоритмизация\pr14_3_Khokhlov\pr14_3_Khokhlov\obj\Debug\net8.0-windows\ref\pr14_3_Khokhlov.dll
